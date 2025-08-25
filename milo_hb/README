@@ -1,0 +1,15 @@
+This is my transcription of an improv done by Milo.
+
+original video (YouTube): https://www.youtube.com/watch?v=08G1aBLHS1k
+original video (Instagram, i didn't watch this): https://www.instagram.com/p/DNZYsASprqF/
+Milo's YouTube: https://www.youtube.com/@MilosPiano
+Milo's Instagram: https://www.instagram.com/milos.piano/
+
+To compile you need GNU Lilypond <https://lilypond.org/>.  Then run:
+
+     lilypond milo_hb.ly
+
+This will create a PDF file and a MIDI file.  For SVG, which was
+used for creating the YouTube sheet music slideshow, pass '-fsvg':
+
+     lilypond -fsvg milo_hb.ly
