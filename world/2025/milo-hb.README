@@ -7,9 +7,9 @@ Milo's Instagram: https://www.instagram.com/milos.piano/
 
 To compile you need GNU Lilypond <https://lilypond.org/>.  Then run:
 
-     lilypond milo_hb.ly
+     lilypond milo-hb.ly
 
 This will create a PDF file and a MIDI file.  For SVG, which was
 used for creating the YouTube sheet music slideshow, pass '-fsvg':
 
-     lilypond -fsvg milo_hb.ly
+     lilypond -fsvg milo-hb.ly
