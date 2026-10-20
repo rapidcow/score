@@ -1,6 +1,8 @@
 % Found! Prokofiev Vision Fugitives Op.22 No.11
 % https://www.youtube.com/?watch=7PCAkEfkHKU&t=661
 
+\version "2.26.0"
+
 \header {
   title = "Unknown"
   composer = "???"
