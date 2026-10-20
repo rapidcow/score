@@ -1,11 +1,13 @@
 % Found! Prokofiev Vision Fugitives Op.22 No.11
-% https://www.youtube.com/?watch=7PCAkEfkHKU&t=661
+% https://www.youtube.com/?watch=7PCAkEfkHKU&t=11m1s
+% (Performance by Boris Berman)
 
 \version "2.26.0"
 
 \header {
-  title = "Unknown"
-  composer = "???"
+  title = "Vision Fugitives"
+  subtitle = \markup { Opus 22, Number 11, \italic "Con vivacità" }
+  composer = "Sergei Prokofiev"
 }
 
 \score {
