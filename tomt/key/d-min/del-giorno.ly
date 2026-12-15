@@ -21,6 +21,6 @@
   a4 f' f e
   a, e' e d
   bes d a d
-  e b ais2
+  e b cis2
 }
 >>
