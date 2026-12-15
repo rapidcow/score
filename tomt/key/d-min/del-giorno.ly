@@ -14,6 +14,7 @@
 }}
 \relative c'' {
 \key d \minor
+% melody (Marimba?)
   a4 f' f e
   a, e' e d
   bes d a d
