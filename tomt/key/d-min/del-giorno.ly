@@ -3,6 +3,15 @@
 % https://www.youtube.com/watch?v=ibILQXo61R0
 % -ss $(( 4*60 + 25 )) -t $(( 36 - 25 ))
 
+% https://lilypond.org/doc/v2.24/Documentation/notation/displaying-chords
+
+<<
+\new ChordNames { \chordmode {
+  d2   a:7/e
+  a:/e d
+  g:m  d:/f
+  e:7  a:7
+}}
 \relative c'' {
 \key d \minor
   a4 f' f e
@@ -10,3 +19,4 @@
   bes d a d
   e b ais2
 }
+>>
