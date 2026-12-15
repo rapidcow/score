@@ -1,6 +1,9 @@
 \version "2.26.0"
 
-% https://www.youtube.com/watch?v=ibILQXo61R0
+% https://www.youtube.com/watch?v=vE5-evmttMk&t=34
+% Del giorno · Daniel Fridell · Sven Lindvall
+
+% via https://www.youtube.com/watch?v=ibILQXo61R0
 % -ss $(( 4*60 + 25 )) -t $(( 36 - 25 ))
 
 % https://lilypond.org/doc/v2.24/Documentation/notation/displaying-chords
