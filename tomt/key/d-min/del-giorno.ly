@@ -3,8 +3,10 @@
 % https://www.youtube.com/watch?v=vE5-evmttMk&t=34
 % Del giorno · Daniel Fridell · Sven Lindvall
 
-% via https://www.youtube.com/watch?v=ibILQXo61R0
+% via https://www.youtube.com/watch?v=ibILQXo61R0?t=265
 % -ss $(( 4*60 + 25 )) -t $(( 36 - 25 ))
+
+% via https://www.youtube.com/watch?v=l4B8FwSXtlw
 
 % https://lilypond.org/doc/v2.24/Documentation/notation/displaying-chords
 
