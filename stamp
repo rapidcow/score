@@ -1,4 +1,10 @@
 #!/bin/sh
+# $Id: - 2026-12-30 12:24:42 -0600 rapidcow $
+[ -n "${LOGNAME}" ] ||
+	{
+		echo >&2 "LOGNAME unset"
+		exit 1
+	}
 nono=0
 while getopts n o
 do
@@ -13,5 +19,15 @@ do
 	esac
 done
 shift $(( OPTIND-1 ))
-: ${1?missing file}
-mkident -I 'Id.unixtime: ${_.mtime}' -I "Id.user: ${LOGNAME}" "$@"
+
+set -- -v env_LOGNAME="$LOGNAME" \
+	-I 'Id.unixtime: ${_.mtime}' \
+	-I 'Id.user: ${env_LOGNAME}'
+
+if [ $nono -eq 1 ]
+then
+	set -- "$@" -n
+else
+	set -- "$@"
+fi
+git diff --name-only -z HEAD^! | xargs -0 git mkident "$@"
