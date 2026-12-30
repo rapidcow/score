@@ -1,5 +1,16 @@
 \version "2.26.0"
-% $Id: song.ly 2026-12-30 03:33:42 -0600 rapidcow $
+% $Id: song.ly 2026-12-30 03:44:19 -0600 rapidcow $
+
+% found :)
+
+% from struthless
+% https://www.youtube.com/watch?v=1Yews2s3cZo&t=436
+
+% Myself and I - Niklas Gabrielsson with Martin Landstrom & His Orchestra
+% https://www.youtube.com/watch?v=6xfT_xRI7fI&t=16
+
+% (I only transcribed the part that was in the
+%  video... because god was that sequence good)
 
 notesR = \relative c'' {
 	\key d \major
@@ -109,15 +120,15 @@ songLyrics = \lyricmode {
 }
 
 \score {
-	<<
-		\new ChordNames { \songChords }
-		\new Staff {
-			\new Voice = "song" {
-				\clef treble \ottava -1 \songMelody
-			}
+<<
+	\new ChordNames { \songChords }
+	\new Staff {
+		\new Voice = "song" {
+			\clef treble \ottava -1 \songMelody
 		}
-		\new Lyrics \lyricsto "song" { \songLyrics }
-	>>
+	}
+	\new Lyrics \lyricsto "song" { \songLyrics }
+>>
 	\layout {}
 	\midi {}
 }
