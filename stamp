@@ -1,5 +1,5 @@
 #!/bin/sh
-# $Id: - 2026-12-30 12:24:42 -0600 rapidcow $
+# $Id: - 2026-12-30 12:25:35 -0600 rapidcow $
 [ -n "${LOGNAME}" ] ||
 	{
 		echo >&2 "LOGNAME unset"
@@ -22,7 +22,8 @@ shift $(( OPTIND-1 ))
 
 set -- -v env_LOGNAME="$LOGNAME" \
 	-I 'Id.unixtime: ${_.mtime}' \
-	-I 'Id.user: ${env_LOGNAME}'
+	-I 'Id.user: ${env_LOGNAME}' \
+	-awt
 
 if [ $nono -eq 1 ]
 then
